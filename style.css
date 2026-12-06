@@ -1,0 +1,148 @@
+
+/* ===== GLOBAL SETTINGS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080D18;
+    color: #E6EDF7;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* ===== NAVIGATION ===== */
+
+header {
+    background: #0D1524;
+    padding: 20px 8%;
+    border-bottom: 1px solid #1E3448;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #42E8A5;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: #E6EDF7;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #42E8A5;
+}
+
+/* ===== HOME SECTION ===== */
+
+#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 12%;
+}
+
+#home p:first-child {
+    color: #42E8A5;
+    letter-spacing: 3px;
+}
+
+#home h1 {
+    font-size: clamp(3rem, 8vw, 5rem);
+    color: #FFFFFF;
+    margin: 10px 0;
+}
+
+#home h2 {
+    color: #42E8A5;
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+}
+
+#home p {
+    max-width: 600px;
+    color: #AAB8CC;
+}
+
+#home a {
+    margin-top: 25px;
+    padding: 12px 24px;
+    border: 1px solid #42E8A5;
+    border-radius: 6px;
+    color: #42E8A5;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+#home a:hover {
+    background: #42E8A5;
+    color: #080D18;
+}
+
+/* ===== GENERAL SECTIONS ===== */
+
+section:not(#home) {
+    padding: 80px 12%;
+}
+
+section h2 {
+    color: #42E8A5;
+    margin-bottom: 20px;
+}
+
+section p {
+    color: #AAB8CC;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background: #0D1524;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #1E3448;
+    color: #71839C;
+}
+
+/* ===== MOBILE RESPONSIVENESS ===== */
+
+@media (max-width: 650px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home {
+        padding: 60px 8%;
+    }
+
+    section:not(#home) {
+        padding: 60px 8%;
+    }
+}
