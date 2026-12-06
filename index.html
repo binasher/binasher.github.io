@@ -4,63 +4,532 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Biniyam's personal developer portfolio">
-    <title>Biniyam | Cybersecurity & Development</title>
+    <meta name="theme-color" content="#080d18">
+
+    <meta name="description"
+        content="Biniyam's personal portfolio — Software development, Linux and cybersecurity.">
+
+    <meta name="author" content="Biniyam">
+
+    <title>Biniyam | Developer & Cybersecurity</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <h2>BINASHER<span>.</span></h2>
+    <div class="background-grid"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
 
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                BINA<span>SHER</span><span class="logo-dot">.</span>
+            </a>
+
+            <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#journey" class="nav-link">Journey</a></li>
+
+                <li>
+                    <a href="#contact" class="nav-contact">
+                        Contact <span>↗</span>
+                    </a>
+                </li>
+
             </ul>
+
         </nav>
     </header>
 
+
     <main>
-        <section id="home">
-            <p>HELLO, WORLD. I'M</p>
-            <h1>Biniyam.</h1>
-            <h2>Aspiring Cybersecurity Engineer</h2>
-            <p>
-                Computer Science student passionate about
-                programming, technology, and cybersecurity.
+
+        <!-- HERO SECTION -->
+
+        <section class="hero container" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="terminal-label">
+                    <span class="status-dot"></span>
+                    <span>WELCOME TO MY DIGITAL SPACE</span>
+                </div>
+
+                <p class="hero-intro">HELLO, WORLD. I'M</p>
+
+                <h1>Biniyam<span class="accent">.</span></h1>
+
+                <h2>
+                    Aspiring <span class="gradient-text">Cybersecurity Engineer</span>
+                </h2>
+
+                <p class="hero-description">
+                    Computer Science student passionate about programming,
+                    problem-solving, Linux, and understanding how technology
+                    works under the hood.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        Explore my work <span>↗</span>
+                    </a>
+
+                    <a href="https://github.com/binasher"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-secondary">
+                        GitHub Profile <span>↗</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-social">
+
+                    <span class="social-line"></span>
+
+                    <span>BUILDING MY FUTURE, ONE PROJECT AT A TIME.</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- TERMINAL CARD -->
+
+            <div class="terminal-card reveal">
+
+                <div class="terminal-top">
+
+                    <div class="terminal-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <span class="terminal-title">binasher@portfolio:~</span>
+
+                    <span class="terminal-menu">•••</span>
+
+                </div>
+
+                <div class="terminal-body">
+
+                    <p><span class="terminal-green">binasher@linux</span>:~$ whoami</p>
+
+                    <h3>Biniyam</h3>
+
+                    <p><span class="terminal-green">binasher@linux</span>:~$ cat interests.txt</p>
+
+                    <ul>
+                        <li>C++ Development</li>
+                        <li>Python Programming</li>
+                        <li>SQL & Databases</li>
+                        <li>Linux Systems</li>
+                        <li>Cybersecurity</li>
+                    </ul>
+
+                    <p><span class="terminal-green">binasher@linux</span>:~$ status</p>
+
+                    <p class="terminal-output">
+                        Learning. Building. Improving.
+                    </p>
+
+                    <p>
+                        <span class="terminal-green">binasher@linux</span>:~$
+                        <span class="cursor"></span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="section container" id="about">
+
+            <div class="section-heading reveal">
+                <span class="section-number">01 / ABOUT</span>
+                <h2>Who am <span class="accent">I?</span></h2>
+                <p>A little introduction to the person behind the code.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-main glass-card reveal">
+
+                    <span class="card-label">ABOUT ME</span>
+
+                    <h3>Curiosity drives my learning.</h3>
+
+                    <p>
+                        I'm a Computer Science student developing my skills
+                        in software development and exploring the world of
+                        cybersecurity.
+                    </p>
+
+                    <p>
+                        I enjoy understanding how things work, solving
+                        problems, tracing code, debugging, and building
+                        practical applications.
+                    </p>
+
+                    <p>
+                        My goal is to become a capable engineer who can
+                        develop reliable software and understand how
+                        to protect digital systems.
+                    </p>
+
+                    <div class="about-quote">
+                        "Believe and start."
+                    </div>
+
+                </div>
+
+
+                <div class="about-side">
+
+                    <div class="glass-card info-card reveal">
+
+                        <span class="info-icon">⌘</span>
+
+                        <div>
+                            <h3>Development</h3>
+                            <p>Learning by building real projects.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="glass-card info-card reveal">
+
+                        <span class="info-icon">⌁</span>
+
+                        <div>
+                            <h3>Problem Solving</h3>
+                            <p>Understanding logic and debugging.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="glass-card info-card reveal">
+
+                        <span class="info-icon">⌖</span>
+
+                        <div>
+                            <h3>Cybersecurity</h3>
+                            <p>Exploring systems and digital security.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS -->
+
+        <section class="section container" id="skills">
+
+            <div class="section-heading reveal">
+                <span class="section-number">02 / TECHNOLOGIES</span>
+                <h2>Tools & <span class="accent">Technologies</span></h2>
+                <p>Technologies I'm learning and working with.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card reveal">
+                    <span class="skill-symbol">C++</span>
+                    <h3>C++</h3>
+                    <p>Programming fundamentals, algorithms and data structures.</p>
+                    <span class="skill-tag">PROGRAMMING</span>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span class="skill-symbol">Py</span>
+                    <h3>Python</h3>
+                    <p>Developing programming and automation skills.</p>
+                    <span class="skill-tag">PROGRAMMING</span>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span class="skill-symbol">SQL</span>
+                    <h3>MySQL</h3>
+                    <p>Relational databases, queries and data management.</p>
+                    <span class="skill-tag">DATABASES</span>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span class="skill-symbol">$_</span>
+                    <h3>Linux</h3>
+                    <p>Working with Linux environments and command-line tools.</p>
+                    <span class="skill-tag">OPERATING SYSTEMS</span>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span class="skill-symbol">HTML</span>
+                    <h3>HTML & CSS</h3>
+                    <p>Building and styling responsive web interfaces.</p>
+                    <span class="skill-tag">WEB DEVELOPMENT</span>
+                </article>
+
+                <article class="skill-card reveal">
+                    <span class="skill-symbol">JS</span>
+                    <h3>JavaScript</h3>
+                    <p>Learning interactive web development.</p>
+                    <span class="skill-tag">WEB DEVELOPMENT</span>
+                </article>
+
+            </div>
+
+            <p class="skills-note">
+                These represent my current learning areas, not claims of mastery.
             </p>
 
-            <a href="#projects">Explore My Projects</a>
         </section>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>
-                I'm learning to build software, understand systems,
-                and explore the world of cybersecurity.
-            </p>
+
+        <!-- PROJECTS -->
+
+        <section class="section container" id="projects">
+
+            <div class="section-heading reveal">
+                <span class="section-number">03 / PORTFOLIO</span>
+                <h2>Featured <span class="accent">Projects</span></h2>
+                <p>Things I've been building and experimenting with.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-top">
+                        <span class="project-icon">01</span>
+                        <span class="project-status">PERSONAL PROJECT</span>
+                    </div>
+
+                    <h3>Student Analyzer</h3>
+
+                    <p>
+                        A C++ student management and analysis application
+                        featuring registration, searching, updating,
+                        sorting, ranking and data analysis.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>C++</span>
+                        <span>Arrays</span>
+                        <span>Functions</span>
+                        <span>Algorithms</span>
+                    </div>
+
+                    <div class="project-bottom">
+                        <span>SOFTWARE DEVELOPMENT</span>
+                        <span>↗</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-top">
+                        <span class="project-icon">02</span>
+                        <span class="project-status">ACADEMIC PROJECT</span>
+                    </div>
+
+                    <h3>Student Registration System</h3>
+
+                    <p>
+                        A Java Swing desktop application exploring
+                        graphical interfaces, account management,
+                        JDBC connectivity and MySQL databases.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Java</span>
+                        <span>Swing</span>
+                        <span>JDBC</span>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="project-bottom">
+                        <span>DESKTOP DEVELOPMENT</span>
+                        <span>↗</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card glass-card reveal">
+
+                    <div class="project-top">
+                        <span class="project-icon">03</span>
+                        <span class="project-status">LIVE WEBSITE</span>
+                    </div>
+
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        My personal developer portfolio, created to
+                        showcase my learning journey, technical interests
+                        and future projects.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>GitHub Pages</span>
+                    </div>
+
+                    <div class="project-bottom">
+                        <span>WEB DEVELOPMENT</span>
+                        <span>↗</span>
+                    </div>
+
+                </article>
+
+            </div>
+
         </section>
 
-        <section id="projects">
-            <h2>My Projects</h2>
-            <p>Projects coming soon...</p>
+
+        <!-- LEARNING JOURNEY -->
+
+        <section class="section container" id="journey">
+
+            <div class="section-heading reveal">
+                <span class="section-number">04 / THE ROAD AHEAD</span>
+                <h2>My Learning <span class="accent">Journey</span></h2>
+                <p>Building knowledge one step at a time.</p>
+            </div>
+
+            <div class="journey-list">
+
+                <div class="journey-item reveal">
+                    <span class="journey-marker"></span>
+                    <div>
+                        <span class="journey-label">CURRENT FOCUS</span>
+                        <h3>C++ & Data Structures</h3>
+                        <p>Strengthening programming fundamentals, algorithms,
+                            tracing and problem-solving.</p>
+                    </div>
+                </div>
+
+                <div class="journey-item reveal">
+                    <span class="journey-marker"></span>
+                    <div>
+                        <span class="journey-label">NEXT STEPS</span>
+                        <h3>Python & Databases</h3>
+                        <p>Building practical applications and improving
+                            database development skills.</p>
+                    </div>
+                </div>
+
+                <div class="journey-item reveal">
+                    <span class="journey-marker"></span>
+                    <div>
+                        <span class="journey-label">LONG-TERM GOAL</span>
+                        <h3>Cybersecurity Engineering</h3>
+                        <p>Developing practical knowledge of operating
+                            systems, networking and security.</p>
+                    </div>
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <a href="https://github.com/binasher">
-                Visit My GitHub
-            </a>
+
+        <!-- CONTACT -->
+
+        <section class="section container" id="contact">
+
+            <div class="contact-card reveal">
+
+                <span class="section-number">05 / GET IN TOUCH</span>
+
+                <h2>Let's connect<span class="accent">.</span></h2>
+
+                <p>
+                    Interested in technology, software development
+                    or cybersecurity? You can find me on GitHub.
+                </p>
+
+                <a href="https://github.com/binasher"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary">
+                    Visit my GitHub <span>↗</span>
+                </a>
+
+                <div class="contact-terminal">
+                    <span class="terminal-green">binasher@linux</span>:~$
+                    echo "Believe and start."
+                </div>
+
+            </div>
+
         </section>
+
     </main>
 
-    <footer>
-        <p>Believe and start. | © 2026 Biniyam</p>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                BINA<span>SHER</span><span class="logo-dot">.</span>
+            </a>
+
+            <p>
+                Designed and built by Biniyam.
+                <span id="year"></span>
+            </p>
+
+            <a href="#home" class="back-top">Back to top ↑</a>
+
+        </div>
+
     </footer>
 
 </body>
